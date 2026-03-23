@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#191c1d",
+              "on-error-container": "#93000a",
+              "on-primary-fixed": "#0d1c32",
+              "tertiary-fixed": "#dbe4ed",
+              "outline-variant": "#c5c6cd",
+              "tertiary-fixed-dim": "#bfc8d0",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed-variant": "#3f484f",
+              "on-secondary-fixed-variant": "#5d4201",
+              "surface-container-highest": "#e1e3e4",
+              "on-secondary": "#ffffff",
+              "on-tertiary-container": "#7c858d",
+              "primary-container": "#0d1c32",
+              "outline": "#75777e",
+              "tertiary": "#000000",
+              "background": "#f8f9fa",
+              "inverse-primary": "#b9c7e4",
+              "secondary-fixed": "#ffdea5",
+              "secondary-container": "#fed488",
+              "surface-tint": "#515f78",
+              "on-tertiary": "#ffffff",
+              "primary-fixed": "#d6e3ff",
+              "on-primary-container": "#76849f",
+              "surface-dim": "#d9dadb",
+              "on-secondary-fixed": "#261900",
+              "on-primary-fixed-variant": "#39475f",
+              "secondary-fixed-dim": "#e9c176",
+              "primary-fixed-dim": "#b9c7e4",
+              "surface-container": "#edeeef",
+              "on-surface-variant": "#44474d",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#e7e8e9",
+              "on-tertiary-fixed": "#141d23",
+              "surface-container-low": "#f3f4f5",
+              "on-secondary-container": "#785a1a",
+              "on-error": "#ffffff",
+              "inverse-surface": "#2e3132",
+              "secondary": "#775a19",
+              "inverse-on-surface": "#f0f1f2",
+              "tertiary-container": "#141d23",
+              "error": "#ba1a1a",
+              "surface-variant": "#e1e3e4",
+              "surface-bright": "#f8f9fa",
+              "primary": "#000000",
+              "on-surface": "#191c1d",
+              "surface": "#f8f9fa",
+              "surface-container-lowest": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .serif-headline { font-family: 'Noto Serif', serif; }
+        .sans-body { font-family: 'Inter', sans-serif; }
+        .tonal-shift-on-scroll { background-color: rgba(248, 249, 250, 0.8); backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center w-full px-8 py-6 max-w-7xl mx-auto">
+<div class="text-xl font-serif tracking-tight text-slate-900">Kings Law Solicitors</div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-slate-600 hover:text-amber-700 transition-colors duration-300" href="#">Home</a>
+<a class="text-slate-600 hover:text-amber-700 transition-colors duration-300" href="#">About</a>
+<a class="text-slate-600 hover:text-amber-700 transition-colors duration-300" href="#">Services</a>
+<a class="text-amber-700 font-semibold border-b border-amber-700 pb-1" href="#">Insights</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 text-sm font-medium tracking-wide uppercase hover:bg-secondary transition-all duration-300">
+                Book Consultation
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20">
+<!-- Hero Section / Title -->
+<header class="max-w-7xl mx-auto px-8 mb-20">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-3xl">
+<span class="text-secondary font-label text-sm uppercase tracking-widest mb-4 block">Our Perspectives</span>
+<h1 class="serif-headline text-5xl md:text-7xl font-bold text-on-primary-fixed tracking-tight leading-none mb-6">
+                        Legal Insights &amp; <br/>Market Intelligence.
+                    </h1>
+<p class="text-on-surface-variant text-lg max-w-xl leading-relaxed">
+                        Expert analysis on evolving regulations, landmark cases, and strategic legal maneuvers across global jurisdictions.
+                    </p>
+</div>
+</div>
+</header>
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row gap-16">
+<!-- Sidebar Navigation (Categories) -->
+<aside class="w-full md:w-64 flex-shrink-0">
+<div class="sticky top-32">
+<div class="mb-10">
+<h2 class="serif-headline text-2xl font-bold mb-2">Practice Areas</h2>
+<p class="text-on-surface-variant text-sm">Expert Legal Counsel</p>
+</div>
+<nav class="flex flex-col space-y-2">
+<button class="group flex items-center justify-between text-amber-700 font-bold border-l-2 border-amber-700 pl-4 py-2 transition-all duration-300">
+<span class="text-sm uppercase tracking-widest">All Insights</span>
+</button>
+<button class="group flex items-center justify-between text-slate-500 pl-4 py-2 hover:bg-slate-100 transition-all duration-300">
+<span class="text-sm uppercase tracking-widest">Corporate Law</span>
+</button>
+<button class="group flex items-center justify-between text-slate-500 pl-4 py-2 hover:bg-slate-100 transition-all duration-300">
+<span class="text-sm uppercase tracking-widest">Family Law</span>
+</button>
+<button class="group flex items-center justify-between text-slate-500 pl-4 py-2 hover:bg-slate-100 transition-all duration-300">
+<span class="text-sm uppercase tracking-widest">Real Estate</span>
+</button>
+<button class="group flex items-center justify-between text-slate-500 pl-4 py-2 hover:bg-slate-100 transition-all duration-300">
+<span class="text-sm uppercase tracking-widest">Litigation</span>
+</button>
+<button class="group flex items-center justify-between text-slate-500 pl-4 py-2 hover:bg-slate-100 transition-all duration-300">
+<span class="text-sm uppercase tracking-widest">Employment</span>
+</button>
+</nav>
+<div class="mt-20 p-8 bg-primary-container text-white relative overflow-hidden">
+<h3 class="serif-headline text-xl mb-4 relative z-10">Legal Newsletter</h3>
+<p class="text-on-primary-container text-sm mb-6 relative z-10">Curated legal updates delivered to your inbox monthly.</p>
+<div class="relative z-10">
+<input class="w-full bg-transparent border-b border-outline-variant/30 py-2 text-sm focus:border-secondary outline-none transition-colors" placeholder="Email Address" type="email"/>
+<button class="mt-4 text-secondary text-sm font-semibold flex items-center gap-2 group">
+                                Subscribe <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Articles Grid -->
+<section class="flex-grow">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-16">
+<!-- Featured Article - Large Span -->
+<article class="lg:col-span-2 group cursor-pointer">
+<div class="relative h-[500px] mb-8 overflow-hidden">
+<div class="absolute inset-0 bg-slate-900/20 group-hover:bg-slate-900/0 transition-colors duration-500"></div>
+<img alt="" class="w-full h-full object-cover grayscale-[0.2] group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Modern law building with glass architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCAId0Ka3rwLleewUG-GSDL5DzMnRKNX-rJlILHtDk5DREbxwOejabPQ4jQ-FOc9UJoP3lPvwB1IGoFJu_IZ_yljCaN2YZf49BGZIZtCzonU0kzxTjhbH-4JlS3oE-9MoY0wqzdhNlybvIoaqVpIEQeVIYZtOS9H0h4xHgg5_rqR-HfAMzzQDT3eNa1AkDzqZ19UPO-739KVNOCvF52KhdPr7lNz83UkO-dNASk4L45VyoIbMi4zJ4WKyxUkTNe19G1OdAv5TQVYuI"/>
+<div class="absolute bottom-8 left-8">
+<span class="bg-secondary px-4 py-1 text-[10px] uppercase tracking-[0.2em] text-white font-bold">Featured Insight</span>
+</div>
+</div>
+<div class="flex items-center gap-4 text-secondary text-[11px] uppercase tracking-widest mb-4">
+<span>May 24, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>Litigation Strategy</span>
+</div>
+<h2 class="serif-headline text-4xl font-bold text-on-primary-fixed mb-4 group-hover:text-secondary transition-colors duration-300 leading-tight">Navigating Complex Commercial Disputes in a Post-Digital Economy.</h2>
+<p class="text-on-surface-variant leading-relaxed max-w-3xl">
+                            As digital assets become integral to corporate balance sheets, the legal framework for dispute resolution must evolve. We examine the current state of international arbitration and emerging precedents in high-stakes litigation.
+                        </p>
+</article>
+<!-- Article 2 -->
+<article class="group cursor-pointer">
+<div class="aspect-[4/3] mb-6 overflow-hidden bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover grayscale-[0.5] group-hover:grayscale-0 transition-all duration-500" data-alt="Professional handshake in a high-end office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANBExKx8CgesT7jxTVtAv9bxm8sAgW1ZF9-yClfGsUTSFbW8yHS33EaLeRO8CmcjRlKCpHMeOXvcgPwc0ItxLd4XUmkRmjjjqIaOsooTU01wrvTaM06kXtpmJFPN6LTVSiKjYF2xKb7F7Stpx9B8pt7FeTVzA88x-KGzfzuXWIgU-yGg8Qfw7a44IKhFdh8VCGDmKCOi4Ew95IPASscp1fBa7qoqnFDlfmN9j0ObgDpogRF_Az21tgO75TS71-dV2-7EJBniS9w-mq"/>
+</div>
+<div class="flex items-center gap-4 text-secondary text-[10px] uppercase tracking-widest mb-3">
+<span>May 20, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>Employment</span>
+</div>
+<h3 class="serif-headline text-2xl font-bold text-on-primary-fixed mb-3 group-hover:text-secondary transition-colors duration-300">The Future of Remote Work and Cross-Border Contracts.</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed line-clamp-3">
+                            Understanding the tax implications and jurisdictional complexities when hiring global talent in a borderless workplace environment.
+                        </p>
+</article>
+<!-- Article 3 -->
+<article class="group cursor-pointer">
+<div class="aspect-[4/3] mb-6 overflow-hidden bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover grayscale-[0.5] group-hover:grayscale-0 transition-all duration-500" data-alt="Luxury real estate development exterior view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMY5XVWWJd9nEzdDnbrbH7hQYGeiI4IYA4XYj84hIm4UBlrRPf5eNpCcDYHaiU2cg6mIHtaeksM6o4bw-fPVdJNlm6P_L_AKOEk8yA3CBsCUjTU0U3WjSd8fjFWcqCKBlsAc9n4d_o9Cv4Yixn7TWP3CEAkm-rSiU8qUaZRGt4Q7apyzKmvn85V3kkIq2SLEYz60lz6-BVHn7-j8C18jGDQlrQCbY_eCe9sMWKUYY3rGfcNTjCB0__CMJc9kaOjavxf_gup5zr-OJh"/>
+</div>
+<div class="flex items-center gap-4 text-secondary text-[10px] uppercase tracking-widest mb-3">
+<span>May 15, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>Real Estate</span>
+</div>
+<h3 class="serif-headline text-2xl font-bold text-on-primary-fixed mb-3 group-hover:text-secondary transition-colors duration-300">Sustainability Regulations in Luxury Real Estate Development.</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed line-clamp-3">
+                            How new green building mandates are reshaping property acquisitions and development timelines in prime London locations.
+                        </p>
+</article>
+<!-- Article 4 -->
+<article class="group cursor-pointer">
+<div class="aspect-[4/3] mb-6 overflow-hidden bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover grayscale-[0.5] group-hover:grayscale-0 transition-all duration-500" data-alt="Abstract image of chess pieces on marble" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2sQ2AO1sTPR-pDW5Da-rQZJOCIPnBGT4VmZIozhcpSePu1Wt7-QMeYMtr4aOmQIyRH1LPoKr3zi9NXBTcQIHM0-8rc7jZMHRvUCBhv_7Bz9yulT_lsNVz7BLkzcFZhOxymsVOJqPrcpmhEezsD85BtYR5ymL7FDMywvsPvpbBNplbB7JQSoiGZXPrOfCQKOW63VvRQq4qDKcW8tyuPN_foDHB3vhslfKPE402oQhsgmwF54J2SdrHb0Yl3DgHD49Yx1ibSNW0PtXO"/>
+</div>
+<div class="flex items-center gap-4 text-secondary text-[10px] uppercase tracking-widest mb-3">
+<span>May 12, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>Corporate Law</span>
+</div>
+<h3 class="serif-headline text-2xl font-bold text-on-primary-fixed mb-3 group-hover:text-secondary transition-colors duration-300">M&amp;A Trends: Navigating Regulatory Scrutiny in Tech Mergers.</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed line-clamp-3">
+                            A strategic guide for corporate leadership navigating the increasingly aggressive antitrust landscape in global technology acquisitions.
+                        </p>
+</article>
+<!-- Article 5 -->
+<article class="group cursor-pointer">
+<div class="aspect-[4/3] mb-6 overflow-hidden bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover grayscale-[0.5] group-hover:grayscale-0 transition-all duration-500" data-alt="Traditional quill and ink on parchment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg9xAo3pmzUzuLbIWE-bVw8RE8HY1jtV70j9trILt2ppicIwDnmIjTraUnI6nifNiHN-8iuokIkknRtfcFrDHAhAGLwB_JyWwaN_xxmWqlmCxVLTMZ1VCFq1jCLD7Aii-jl6XjUqtWJoEouT7q1kTLvhnfcMB_0X_K9hXTSJ9aDSRlXUdlA2rU7NWshCqBOR400lt72IIiBqDwoyvoVSDkU1TTgtFS-ZNcS21zZKJPAtvQKtTkA-yoNCGymtSlLrDZI0wRpkIDBIzV"/>
+</div>
+<div class="flex items-center gap-4 text-secondary text-[10px] uppercase tracking-widest mb-3">
+<span>May 05, 2024</span>
+<span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+<span>Family Law</span>
+</div>
+<h3 class="serif-headline text-2xl font-bold text-on-primary-fixed mb-3 group-hover:text-secondary transition-colors duration-300">Asset Protection and Multi-Generational Wealth Transfer.</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed line-clamp-3">
+                            Best practices for High Net Worth Individuals in structuring trusts and estate plans that withstand evolving global tax laws.
+                        </p>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-24 flex items-center justify-center gap-8 border-t border-slate-200 pt-12">
+<button class="flex items-center gap-2 text-slate-400 cursor-not-allowed uppercase tracking-widest text-xs font-bold">
+<span class="material-symbols-outlined text-sm">west</span> Previous
+                    </button>
+<div class="flex gap-4">
+<button class="w-10 h-10 flex items-center justify-center bg-primary text-white text-xs font-bold">01</button>
+<button class="w-10 h-10 flex items-center justify-center text-slate-600 hover:bg-slate-100 text-xs font-bold transition-colors">02</button>
+<button class="w-10 h-10 flex items-center justify-center text-slate-600 hover:bg-slate-100 text-xs font-bold transition-colors">03</button>
+</div>
+<button class="flex items-center gap-2 text-slate-900 hover:text-secondary uppercase tracking-widest text-xs font-bold transition-colors">
+                        Next <span class="material-symbols-outlined text-sm">east</span>
+</button>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-20 pt-20 pb-10 bg-slate-50">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 border-t border-slate-200">
+<div class="col-span-1">
+<span class="text-2xl font-serif text-slate-900 mb-4 block">Kings Law Solicitors</span>
+<p class="text-slate-600 text-sm leading-relaxed max-w-xs">
+                    Prestigious legal representation for corporate and private clients. Established authority since 1988.
+                </p>
+</div>
+<div>
+<h4 class="font-headline font-bold text-slate-900 mb-6">Contact</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-slate-600 text-sm">
+<span class="material-symbols-outlined text-amber-700 text-lg">location_on</span>
+<span>Mayfair Office, 12 Berkeley Square,<br/>London W1J 6BD</span>
+</li>
+<li class="flex items-center gap-3 text-slate-600 text-sm">
+<span class="material-symbols-outlined text-amber-700 text-lg">call</span>
+<span>+44 (0) 20 7946 0123</span>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold text-slate-900 mb-6">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block text-sm" href="#">Contact</a></li>
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block text-sm" href="#">Locations</a></li>
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block text-sm underline decoration-1 underline-offset-4" href="#">Insights</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold text-slate-900 mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block text-sm" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block text-sm" href="#">SRA Regulation</a></li>
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block text-sm" href="#">Terms of Business</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-20 pt-8 border-t border-slate-200/50 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-400 text-xs">© 2024 Kings Law Solicitors. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-amber-700 transition-colors" href="#"><span class="material-symbols-outlined text-xl">brand_family</span></a>
+<a class="text-slate-400 hover:text-amber-700 transition-colors" href="#"><span class="material-symbols-outlined text-xl">share</span></a>
+</div>
+</div>
+</footer>
+</body></html>

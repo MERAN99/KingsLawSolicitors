@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-sm {
+            text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "on-background": "#191c1d",
+                "on-error-container": "#93000a",
+                "on-primary-fixed": "#0d1c32",
+                "tertiary-fixed": "#dbe4ed",
+                "outline-variant": "#c5c6cd",
+                "tertiary-fixed-dim": "#bfc8d0",
+                "on-primary": "#ffffff",
+                "on-tertiary-fixed-variant": "#3f484f",
+                "on-secondary-fixed-variant": "#5d4201",
+                "surface-container-highest": "#e1e3e4",
+                "on-secondary": "#ffffff",
+                "on-tertiary-container": "#7c858d",
+                "primary-container": "#0d1c32",
+                "outline": "#75777e",
+                "tertiary": "#000000",
+                "background": "#f8f9fa",
+                "inverse-primary": "#b9c7e4",
+                "secondary-fixed": "#ffdea5",
+                "secondary-container": "#fed488",
+                "surface-tint": "#515f78",
+                "on-tertiary": "#ffffff",
+                "primary-fixed": "#d6e3ff",
+                "on-primary-container": "#76849f",
+                "surface-dim": "#d9dadb",
+                "on-secondary-fixed": "#261900",
+                "on-primary-fixed-variant": "#39475f",
+                "secondary-fixed-dim": "#e9c176",
+                "primary-fixed-dim": "#b9c7e4",
+                "surface-container": "#edeeef",
+                "on-surface-variant": "#44474d",
+                "error-container": "#ffdad6",
+                "surface-container-high": "#e7e8e9",
+                "on-tertiary-fixed": "#141d23",
+                "surface-container-low": "#f3f4f5",
+                "on-secondary-container": "#785a1a",
+                "on-error": "#ffffff",
+                "inverse-surface": "#2e3132",
+                "secondary": "#775a19",
+                "inverse-on-surface": "#f0f1f2",
+                "tertiary-container": "#141d23",
+                "error": "#ba1a1a",
+                "surface-variant": "#e1e3e4",
+                "surface-bright": "#f8f9fa",
+                "primary": "#000000",
+                "on-surface": "#191c1d",
+                "surface": "#f8f9fa",
+                "surface-container-lowest": "#ffffff"
+              },
+              fontFamily: {
+                "headline": ["Noto Serif"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm">
+<nav class="flex justify-between items-center w-full px-8 py-6 max-w-7xl mx-auto">
+<div class="text-xl font-headline tracking-tight text-slate-900">Kings Law Solicitors</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center space-x-12">
+<a class="text-slate-600 hover:text-amber-700 transition-colors duration-300" href="#">Home</a>
+<a class="text-amber-700 font-semibold border-b border-amber-700 pb-1" href="#">About</a>
+<a class="text-slate-600 hover:text-amber-700 transition-colors duration-300" href="#">Services</a>
+<a class="text-slate-600 hover:text-amber-700 transition-colors duration-300" href="#">Insights</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 text-sm font-medium hover:bg-secondary transition-all duration-500 ease-in-out active:scale-95">
+                Book Consultation
+            </button>
+</nav>
+</header>
+<main class="pt-32">
+<!-- Hero Section: Our Firm -->
+<section class="max-w-7xl mx-auto px-8 py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-7">
+<span class="text-secondary font-label text-sm tracking-[0.2em] uppercase mb-6 block">Established Heritage</span>
+<h1 class="font-headline text-6xl md:text-8xl text-primary leading-tight mb-8 tracking-tighter">Our Firm</h1>
+<div class="space-y-6 max-w-2xl">
+<p class="text-xl text-on-surface-variant font-light leading-relaxed">
+                            Kings Law Solicitors represents a standard of legal excellence refined through decades of service within the UK's most complex legal landscapes. 
+                        </p>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                            Founded on the principles of absolute integrity and intellectual rigor, our firm has evolved into a premier destination for corporate entities and private clients who demand more than just representation—they require strategic partnership.
+                        </p>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" data-alt="Stately architecture of a historic London legal building" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACaHHTvC5F-M4aLLzrBKDRg6nys6K98cA7ro48IiiG46dok7SWWwZXNBNMjPxet13Aqc0nfDcK_YVRlbKY0cg7eTl5ieAfWSoIPj2H_LU7pTCNc1F0w48UiD_KBY7m2mfIh85AOW1eIp_KKLWzIvEi2MXHtyjf_lxM_Wxc4bQWGxmq9z4DnNoMgC-awjTqQM45yMwViRFNzu1ZM4NdMcq5zl20njrso4in0UzoUn8vmTqaC-05gR2Y08wdV1SBCydjAv9UUtfI6TVx"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-primary-container p-10 text-on-primary hidden md:block">
+<p class="font-headline text-4xl mb-2">25+</p>
+<p class="text-xs tracking-widest uppercase opacity-70">Years of Excellence</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission: Asymmetric Bento Layout -->
+<section class="bg-surface-container-low py-32">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div class="max-w-2xl">
+<span class="text-secondary font-label text-sm tracking-[0.2em] uppercase mb-4 block">Our Ethos</span>
+<h2 class="font-headline text-5xl text-primary leading-tight">Fairness, Trust, and Client Success.</h2>
+</div>
+<div class="w-24 h-[1px] bg-outline-variant mb-4 hidden md:block"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-1">
+<div class="bg-surface-container-lowest p-12 flex flex-col justify-between min-h-[320px]">
+<span class="material-symbols-outlined text-secondary text-4xl">balance</span>
+<div>
+<h3 class="font-headline text-2xl mb-4">Unwavering Fairness</h3>
+<p class="text-on-surface-variant leading-relaxed">Equity is the cornerstone of our practice. We navigate legal complexities with a commitment to justice that transcends the courtroom.</p>
+</div>
+</div>
+<div class="bg-primary text-on-primary p-12 flex flex-col justify-between min-h-[320px]">
+<span class="material-symbols-outlined text-secondary-fixed-dim text-4xl">verified_user</span>
+<div>
+<h3 class="font-headline text-2xl mb-4">Secured Trust</h3>
+<p class="opacity-80 leading-relaxed">Confidentiality and reliability are not merely policies; they are the sacred bonds we share with every client we represent.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-12 flex flex-col justify-between min-h-[320px]">
+<span class="material-symbols-outlined text-secondary text-4xl">trending_up</span>
+<div>
+<h3 class="font-headline text-2xl mb-4">Measured Success</h3>
+<p class="text-on-surface-variant leading-relaxed">We define our triumph by the results achieved for our clients. Every strategy is data-driven and outcome-focused.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="py-32 max-w-7xl mx-auto px-8">
+<div class="text-center mb-24">
+<span class="text-secondary font-label text-sm tracking-[0.2em] uppercase mb-4 block">Leadership</span>
+<h2 class="font-headline text-5xl text-primary">The Legal Minds</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-16">
+<!-- Member 1 -->
+<div class="group">
+<div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Professional headshot of a senior male partner in a suit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8vBgfd02hrCAA6XarYUeG5eXKZB6eVyJIrrxitIw8fzStMq_0HOMxccnwEREGMPh8coCdvexYrxT7PhmOhsqKMBXCPgB_2ZVDYpv7hOLMGI9nMHFNpWC8cGzDvaK11n63uQj2zcfVJrx7QnzF3fK9WPjnsCBMnAjob3JBUIxvEa-2inbHWVpbgumm5hN59wHyO8pgyVyVktA0HqBcjrkVSQzx6_C52-NcoGCMRDwJOSGnvZRGSBQaTrDSUk62_KosZNBA6OAhhfXH"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Alistair Kings</h4>
+<p class="text-secondary font-label text-xs uppercase tracking-widest mb-4">Senior Partner</p>
+<p class="text-sm text-on-surface-variant leading-relaxed pr-4">Specializing in High-Stakes Corporate Litigation and International Arbitration.</p>
+</div>
+<!-- Member 2 -->
+<div class="group">
+<div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Professional headshot of a female lead solicitor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2H1HpYO61MmhFXyi8Pjbirb7dTifknQfU9_xku4fL-GsdDLgRa1crWab6eMGHWt0sj2dgRXUq2qDt1DVtqFy-sxQkc-o757XSxt9_87MEZcKEnFZHWvGtyA1FIiukO84cz-tqw8Wc4ISxOLF6Fb7WjtuywIZOQbgQsTc3g8pA5p5guEgeefHxhFRsP7eu0sHrq3Z-VV08tikW3d9Go7ZzmIRad5zjPZViIQqeXbtmklCdCYc7B_4CfkGPUL1aRuw_mIWv9yIi7XrS"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Eleanor Vance</h4>
+<p class="text-secondary font-label text-xs uppercase tracking-widest mb-4">Lead Solicitor</p>
+<p class="text-sm text-on-surface-variant leading-relaxed pr-4">Expertise in Family Law and Private Wealth Management for high-net-worth individuals.</p>
+</div>
+<!-- Member 3 -->
+<div class="group">
+<div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Professional headshot of a male associate lawyer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi1e3VyssH80xY3rOU6q3ulWXfj3fNA-yj47QG2k0h9Ef0N_KWqEsf2O3n6Kluajd6kQk2DmTEJVHXbvEWkWNWnGDot-Yk8LjgyZOEJbsHBx3WQ6hCXepiCQ2fYEBwC02b-UQMDtU7-v6qHlLJxJsNdhoqjOOrJY9yIxK8X1N4Az49-yU9irBPBBmv23Yw73Ae2ihWiANOKo3IZENSwb9C6YlQNZZ2WrtvtGRiuCxV9HgfrOIC0D7n7dAlzxMGxdz2M_ec8_Qt_myP"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Julian Thorne</h4>
+<p class="text-secondary font-label text-xs uppercase tracking-widest mb-4">Head of Real Estate</p>
+<p class="text-sm text-on-surface-variant leading-relaxed pr-4">Directing commercial property acquisitions and large-scale development projects.</p>
+</div>
+<!-- Member 4 -->
+<div class="group">
+<div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="Professional headshot of a female employment lawyer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG7YCNbY8Qsfjs7BCgVK00NDhGF6_nAsFUgy9-1bgfNhVAI2olgKbRantNE-1DABpnOWO-md5SjN1UJS197ubyoGFFlmxrqRF853I9R8XR4yRYauj3NgrtxzOtY6JRGfmjAukLE0k_3vxWA9vUxZhcMKGCHPhzvQy_b5s6gZ7ffSfQX-HsHRgqovftxvIeg1DVZI1vGo68YgJarWbuw5XaMrfmILr_654l17qg-F_VwzkS2mt54xEubemXmCyeveSzuUrpy6OpKi2N"/>
+</div>
+<h4 class="font-headline text-xl text-primary mb-1">Sienna Blake</h4>
+<p class="text-secondary font-label text-xs uppercase tracking-widest mb-4">Employment Counsel</p>
+<p class="text-sm text-on-surface-variant leading-relaxed pr-4">Advocating for corporate compliance and complex labor relationship management.</p>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="max-w-7xl mx-auto px-8 mb-32">
+<div class="bg-primary p-16 md:p-24 relative overflow-hidden">
+<!-- Decorative background elements -->
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+<svg class="w-full h-full fill-white" viewbox="0 0 100 100">
+<path d="M0,0 L100,0 L100,100 Z"></path>
+</svg>
+</div>
+<div class="relative z-10 max-w-2xl">
+<h2 class="font-headline text-4xl md:text-5xl text-on-primary mb-8 leading-tight">Ready to discuss your legal strategy with our partners?</h2>
+<div class="flex flex-wrap gap-6">
+<button class="bg-white text-primary px-10 py-4 font-medium hover:bg-secondary-fixed transition-colors">
+                            Request a Call
+                        </button>
+<button class="text-secondary-fixed-dim border-b border-secondary-fixed-dim pb-1 hover:text-white transition-colors flex items-center gap-2">
+                            View Our Services <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 w-full mt-20 pt-20 pb-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 border-t border-slate-200 pt-16">
+<div class="col-span-1 md:col-span-1">
+<span class="text-2xl font-headline text-slate-900 mb-4 block">Kings Law Solicitors</span>
+<p class="text-slate-500 text-sm leading-relaxed">Providing sophisticated legal solutions with precision and care from our London headquarters.</p>
+</div>
+<div>
+<h5 class="font-headline text-slate-900 mb-6">Services</h5>
+<ul class="space-y-4">
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block" href="#">Corporate Law</a></li>
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block" href="#">Family Law</a></li>
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block" href="#">Litigation</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-headline text-slate-900 mb-6">Firm</h5>
+<ul class="space-y-4">
+<li><a class="text-amber-700 underline decoration-1 underline-offset-4 block" href="#">About Us</a></li>
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block" href="#">Insights</a></li>
+<li><a class="text-slate-600 hover:text-amber-700 hover:translate-x-1 transition-all duration-300 block" href="#">Locations</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-headline text-slate-900 mb-6">Contact</h5>
+<address class="not-italic text-slate-600 text-sm space-y-2">
+<p>Mayfair, London W1K</p>
+<p>contact@kingslaw.co.uk</p>
+<p>+44 (0) 20 7946 0000</p>
+</address>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-slate-200/50 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 text-xs">© 2024 Kings Law Solicitors. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="text-slate-500 text-xs hover:text-amber-700 transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 text-xs hover:text-amber-700 transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>

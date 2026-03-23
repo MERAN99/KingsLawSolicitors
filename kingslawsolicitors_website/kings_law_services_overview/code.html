@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | Kings Law Solicitors</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#191c1d",
+              "on-error-container": "#93000a",
+              "on-primary-fixed": "#0d1c32",
+              "tertiary-fixed": "#dbe4ed",
+              "outline-variant": "#c5c6cd",
+              "tertiary-fixed-dim": "#bfc8d0",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed-variant": "#3f484f",
+              "on-secondary-fixed-variant": "#5d4201",
+              "surface-container-highest": "#e1e3e4",
+              "on-secondary": "#ffffff",
+              "on-tertiary-container": "#7c858d",
+              "primary-container": "#0d1c32",
+              "outline": "#75777e",
+              "tertiary": "#000000",
+              "background": "#f8f9fa",
+              "inverse-primary": "#b9c7e4",
+              "secondary-fixed": "#ffdea5",
+              "secondary-container": "#fed488",
+              "surface-tint": "#515f78",
+              "on-tertiary": "#ffffff",
+              "primary-fixed": "#d6e3ff",
+              "on-primary-container": "#76849f",
+              "surface-dim": "#d9dadb",
+              "on-secondary-fixed": "#261900",
+              "on-primary-fixed-variant": "#39475f",
+              "secondary-fixed-dim": "#e9c176",
+              "primary-fixed-dim": "#b9c7e4",
+              "surface-container": "#edeeef",
+              "on-surface-variant": "#44474d",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#e7e8e9",
+              "on-tertiary-fixed": "#141d23",
+              "surface-container-low": "#f3f4f5",
+              "on-secondary-container": "#785a1a",
+              "on-error": "#ffffff",
+              "inverse-surface": "#2e3132",
+              "secondary": "#775a19",
+              "inverse-on-surface": "#f0f1f2",
+              "tertiary-container": "#141d23",
+              "error": "#ba1a1a",
+              "surface-variant": "#e1e3e4",
+              "surface-bright": "#f8f9fa",
+              "primary": "#000000",
+              "on-surface": "#191c1d",
+              "surface": "#f8f9fa",
+              "surface-container-lowest": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        .bg-mesh {
+            background-color: #f8f9fa;
+            background-image: radial-gradient(at 0% 0%, rgba(201, 160, 89, 0.05) 0px, transparent 50%), radial-gradient(at 100% 100%, rgba(13, 28, 50, 0.03) 0px, transparent 50%);
+        }
+        .card-hover-effect:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 24px 48px -12px rgba(13, 28, 50, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center w-full px-8 py-6 max-w-7xl mx-auto">
+<a class="text-xl font-serif tracking-tight text-slate-900" href="#">Kings Law Solicitors</a>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-slate-600 hover:text-amber-700 transition-colors duration-300" href="#">Home</a>
+<a class="text-slate-600 hover:text-amber-700 transition-colors duration-300" href="#">About</a>
+<a class="text-amber-700 font-semibold border-b border-amber-700 pb-1" href="#">Services</a>
+<a class="text-slate-600 hover:text-amber-700 transition-colors duration-300" href="#">Insights</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 font-medium text-sm tracking-wide transition-all duration-300 hover:bg-secondary active:scale-95">
+                Book Consultation
+            </button>
+</div>
+</nav>
+<main class="pt-32 bg-mesh min-h-screen">
+<!-- Hero Section -->
+<header class="max-w-7xl mx-auto px-8 mb-24">
+<div class="max-w-3xl">
+<span class="text-secondary font-label text-sm uppercase tracking-[0.2em] mb-4 block">Expert Legal Counsel</span>
+<h1 class="font-headline text-5xl md:text-7xl text-on-primary-fixed leading-tight mb-8 tracking-tight">Our Legal Services</h1>
+<p class="text-lg text-on-surface-variant leading-relaxed max-w-2xl font-light">
+                    Bespoke legal solutions tailored to your unique requirements. We combine traditional legal rigor with a modern, client-focused approach to deliver exceptional outcomes.
+                </p>
+</div>
+</header>
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row gap-16">
+<!-- SideNavBar (Practice Areas) -->
+<aside class="hidden md:block h-screen w-64 sticky top-32">
+<div class="flex flex-col space-y-8">
+<div>
+<h2 class="font-headline text-2xl text-on-primary-fixed mb-1">Practice Areas</h2>
+<p class="text-xs font-label uppercase tracking-widest text-secondary">Expert Legal Counsel</p>
+</div>
+<nav class="flex flex-col space-y-4">
+<a class="text-amber-700 font-bold border-l-2 border-amber-700 pl-4 py-1 transition-all" href="#">Corporate Law</a>
+<a class="text-slate-500 pl-4 py-1 hover:text-slate-900 hover:bg-slate-100 transition-all" href="#">Family Law</a>
+<a class="text-slate-500 pl-4 py-1 hover:text-slate-900 hover:bg-slate-100 transition-all" href="#">Real Estate</a>
+<a class="text-slate-500 pl-4 py-1 hover:text-slate-900 hover:bg-slate-100 transition-all" href="#">Litigation</a>
+<a class="text-slate-500 pl-4 py-1 hover:text-slate-900 hover:bg-slate-100 transition-all" href="#">Employment</a>
+</nav>
+</div>
+</aside>
+<!-- Services Content -->
+<section class="flex-1">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 pb-32">
+<!-- Service Card: Immigration & Asylum -->
+<div class="bg-surface-container-lowest p-10 border-l-2 border-transparent hover:border-secondary transition-all duration-500 card-hover-effect">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="public">public</span>
+<span class="text-[10px] font-label uppercase tracking-widest text-outline">Ref: IM-01</span>
+</div>
+<h3 class="font-headline text-2xl text-on-primary-fixed mb-4">Immigration &amp; Asylum</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed font-light">Navigating the complexities of international migration with precision and compassion.</p>
+<ul class="space-y-3 mb-10">
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Spouse and Family Visas
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Tier 2 Work Permits
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Asylum and Human Rights Claims
+                            </li>
+</ul>
+<div class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant/20">
+<button class="text-secondary text-sm font-semibold border-b border-secondary pb-1 hover:text-primary hover:border-primary transition-all">Learn More</button>
+<span class="material-symbols-outlined text-outline-variant hover:text-secondary cursor-pointer transition-colors" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card: Civil Litigation -->
+<div class="bg-surface-container-lowest p-10 border-l-2 border-transparent hover:border-secondary transition-all duration-500 card-hover-effect">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="gavel">gavel</span>
+<span class="text-[10px] font-label uppercase tracking-widest text-outline">Ref: CL-02</span>
+</div>
+<h3 class="font-headline text-2xl text-on-primary-fixed mb-4">Civil Litigation</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed font-light">Resolving disputes through meticulous strategy and robust representation.</p>
+<ul class="space-y-3 mb-10">
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Contractual Disputes
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Professional Negligence
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Debt Recovery Actions
+                            </li>
+</ul>
+<div class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant/20">
+<button class="text-secondary text-sm font-semibold border-b border-secondary pb-1 hover:text-primary hover:border-primary transition-all">Learn More</button>
+<span class="material-symbols-outlined text-outline-variant hover:text-secondary cursor-pointer transition-colors" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card: Conveyancing -->
+<div class="bg-surface-container-lowest p-10 border-l-2 border-transparent hover:border-secondary transition-all duration-500 card-hover-effect">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="domain">domain</span>
+<span class="text-[10px] font-label uppercase tracking-widest text-outline">Ref: RE-03</span>
+</div>
+<h3 class="font-headline text-2xl text-on-primary-fixed mb-4">Conveyancing</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed font-light">Streamlined property transactions for residential and commercial interests.</p>
+<ul class="space-y-3 mb-10">
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Residential Sales &amp; Purchases
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Commercial Leasehold
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Portfolio Management
+                            </li>
+</ul>
+<div class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant/20">
+<button class="text-secondary text-sm font-semibold border-b border-secondary pb-1 hover:text-primary hover:border-primary transition-all">Learn More</button>
+<span class="material-symbols-outlined text-outline-variant hover:text-secondary cursor-pointer transition-colors" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card: Employment Law -->
+<div class="bg-surface-container-lowest p-10 border-l-2 border-transparent hover:border-secondary transition-all duration-500 card-hover-effect">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="work">work</span>
+<span class="text-[10px] font-label uppercase tracking-widest text-outline">Ref: EL-04</span>
+</div>
+<h3 class="font-headline text-2xl text-on-primary-fixed mb-4">Employment Law</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed font-light">Protecting the rights of employees and employers in the modern workplace.</p>
+<ul class="space-y-3 mb-10">
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Unfair Dismissal Claims
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Settlement Agreements
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Discrimination Cases
+                            </li>
+</ul>
+<div class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant/20">
+<button class="text-secondary text-sm font-semibold border-b border-secondary pb-1 hover:text-primary hover:border-primary transition-all">Learn More</button>
+<span class="material-symbols-outlined text-outline-variant hover:text-secondary cursor-pointer transition-colors" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card: Family Law -->
+<div class="bg-surface-container-lowest p-10 border-l-2 border-transparent hover:border-secondary transition-all duration-500 card-hover-effect">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="family_restroom">family_restroom</span>
+<span class="text-[10px] font-label uppercase tracking-widest text-outline">Ref: FL-05</span>
+</div>
+<h3 class="font-headline text-2xl text-on-primary-fixed mb-4">Family Law</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed font-light">Sensitive and professional guidance through personal transitions.</p>
+<ul class="space-y-3 mb-10">
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Divorce and Separation
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Child Arrangement Orders
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Financial Settlements
+                            </li>
+</ul>
+<div class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant/20">
+<button class="text-secondary text-sm font-semibold border-b border-secondary pb-1 hover:text-primary hover:border-primary transition-all">Learn More</button>
+<span class="material-symbols-outlined text-outline-variant hover:text-secondary cursor-pointer transition-colors" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card: Property Disputes -->
+<div class="bg-surface-container-lowest p-10 border-l-2 border-transparent hover:border-secondary transition-all duration-500 card-hover-effect">
+<div class="mb-8 flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="home_work">home_work</span>
+<span class="text-[10px] font-label uppercase tracking-widest text-outline">Ref: PD-06</span>
+</div>
+<h3 class="font-headline text-2xl text-on-primary-fixed mb-4">Property Disputes</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed font-light">Expert advocacy for boundary, landlord, and tenant disagreements.</p>
+<ul class="space-y-3 mb-10">
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Possession Proceedings
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Boundary Disputes
+                            </li>
+<li class="flex items-center text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary mr-3 text-lg" data-icon="check_small">check_small</span>
+                                Right of Way Issues
+                            </li>
+</ul>
+<div class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant/20">
+<button class="text-secondary text-sm font-semibold border-b border-secondary pb-1 hover:text-primary hover:border-primary transition-all">Learn More</button>
+<span class="material-symbols-outlined text-outline-variant hover:text-secondary cursor-pointer transition-colors" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Featured Consultation CTA -->
+<section class="bg-primary-container text-on-primary-container py-24">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="max-w-2xl text-center md:text-left">
+<h2 class="font-headline text-4xl md:text-5xl text-white mb-6">Unrivalled Legal Expertise Awaits</h2>
+<p class="text-on-primary-container text-lg opacity-80 leading-relaxed font-light">
+                        Our solicitors are ready to discuss your case. We provide an initial assessment to understand your objectives and map out the most efficient legal path forward.
+                    </p>
+</div>
+<div class="flex-shrink-0">
+<button class="bg-secondary text-white px-10 py-5 font-medium text-lg tracking-wide hover:bg-secondary-fixed-dim transition-colors duration-300">
+                        Schedule a Free Case Review
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-20 pt-20 pb-10 bg-slate-50">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8 border-t border-slate-200 pt-20">
+<div class="col-span-1 md:col-span-1">
+<span class="text-2xl font-serif text-slate-900 mb-4 block">Kings Law Solicitors</span>
+<p class="text-slate-600 font-light text-sm leading-relaxed">
+                    Providing expert legal services with integrity and precision across the UK.
+                </p>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-headline text-slate-900 font-bold mb-2">Our Firm</h4>
+<a class="text-slate-600 hover:text-amber-700 transition-transform duration-300 hover:translate-x-1" href="#">About Us</a>
+<a class="text-slate-600 hover:text-amber-700 transition-transform duration-300 hover:translate-x-1" href="#">Locations</a>
+<a class="text-slate-600 hover:text-amber-700 transition-transform duration-300 hover:translate-x-1" href="#">Our People</a>
+<a class="text-slate-600 hover:text-amber-700 transition-transform duration-300 hover:translate-x-1" href="#">Careers</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-headline text-slate-900 font-bold mb-2">Legal Services</h4>
+<a class="text-amber-700 underline decoration-1 underline-offset-4" href="#">Services Overview</a>
+<a class="text-slate-600 hover:text-amber-700 transition-transform duration-300 hover:translate-x-1" href="#">Family Law</a>
+<a class="text-slate-600 hover:text-amber-700 transition-transform duration-300 hover:translate-x-1" href="#">Immigration</a>
+<a class="text-slate-600 hover:text-amber-700 transition-transform duration-300 hover:translate-x-1" href="#">Real Estate</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-headline text-slate-900 font-bold mb-2">Contact</h4>
+<p class="text-slate-600 text-sm">42 Chancery Lane, London<br/>WC2A 1JP, United Kingdom</p>
+<p class="text-slate-600 text-sm">T: +44 (0) 20 7946 0000</p>
+<p class="text-slate-600 text-sm">E: enquiries@kingslaw.com</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-20 pt-8 border-t border-slate-200/50 flex flex-col md:flex-row justify-between items-center text-slate-400 text-xs tracking-widest uppercase">
+<span>© 2024 Kings Law Solicitors. All rights reserved.</span>
+<div class="flex space-x-8 mt-4 md:mt-0">
+<a class="hover:text-slate-900" href="#">Privacy Policy</a>
+<a class="hover:text-slate-900" href="#">Terms of Service</a>
+<a class="hover:text-slate-900" href="#">Cookies</a>
+</div>
+</div>
+</footer>
+</body></html>
